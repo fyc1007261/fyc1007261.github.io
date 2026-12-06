@@ -14,10 +14,10 @@ I am Yifan Cai, currently a postdoctoral researcher at the [University of Britis
 I got my PhD in [Computer and Information Science](https://www.cis.upenn.edu/) at the [University of Pennsylvania](https://www.upenn.edu/) in 2026, advised by Prof. [Linh Thi Xuan Phan](https://www.cis.upenn.edu/~linhphan/). I got my bachelor's degree from the School of Software at Shanghai Jiao Tong University in 2020. 
 
 My projects mainly focus on achieving **timeliness** and **security** in resource-constrained systems, including traditional distributed systems and real-time cyber-physical systems (CPS). My past and present projects include but are not limited to:
-- Ensuring data confidentiality and integrity across memory tiers *(VeriDB and UEM)*
-- Byzantine fault-resilient cyber-physical systems *(GeoShield)*
-- Scheduling-based side channels in IoT/embedded platforms *(STAMP)*
-- Analyzing performance (e.g., deadline violations) in complex systems *(LTA Analysis)*
+* Ensuring data confidentiality and integrity across memory tiers *(VeriDB and UEM)*
+* Byzantine fault-resilient cyber-physical systems *(GeoShield)*
+* Side channel discovery and mitigation in cyber-physical systems *(STAMP, ICS-Shade)*
+* Techniques to analyze and improve timeliness in real-time systems *(LTA Analysis, Rasco, etc.)*
 
 Here is an overview of my projects. Feel free to reach out to me if you are interested in my work, or check out my [CV](./files/YifanCai.pdf) and [publications](./publications)!
 
@@ -33,12 +33,19 @@ During undergraduate, I worked as a research intern at Penn advised by Prof. [Vi
 
 
 ### Teaching and Services
-- Teaching assistant, University of Pennsylvania
-	-  CIS 505 Software Systems, 2021 Fall 
-	-  CIS 505 Software Systems, 2022 Fall 
+* Teaching assistant, University of Pennsylvania
+	*  CIS 505 Software Systems, 2021 Fall 
+	*  CIS 505 Software Systems, 2022 Fall 
 		
-- Journal Review
-	- IEEE Transactions on Information Forensics and Security (TIFS)
-	- IEEE Internet of Things Journal (IoT-J)
-	- ACM Transactions on Embedded Computing Systems (TECS)
-	- Computer Networks
+* Conference Reviewer
+	* IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS): 2027
+	* European Conference on Computer Systems (EuroSys): 2027
+	* ACM/IEEE International Conference on Cyber-Physical and Autonomous Systems (HSCC+ICCPS): 2027
+	* Annual IEEE International Conference on Dependable Systems and Networks (DSN): 2027
+	* ACM Conference on Digital Transformation (DXConf): 2026
+	
+* Journal Reviewer
+	* IEEE Transactions on Information Forensics and Security (TIFS)
+	* IEEE Internet of Things Journal (IoT-J)
+	* ACM Transactions on Embedded Computing Systems (TECS)
+	* Computer Networks
